@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spark City - Emergency</title>
+
+    <link rel="stylesheet" href="emergency.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <img src="images/spark-city-logo.png" alt="Spark City Logo">
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <a href="dashboard.html" class="menu-item">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="reports.html" class="menu-item">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <span>Reports</span>
+                </a>
+
+                <a href="traffic.html" class="menu-item">
+                    <i class="fa-solid fa-car"></i>
+                    <span>Smart Traffic</span>
+                </a>
+
+                <a href="emergency.html" class="menu-item active">
+                    <i class="fa-solid fa-plus"></i>
+                    <span>Emergency</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-trash-can"></i>
+                    <span>Waste Management</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-wind"></i>
+                    <span>Air Quality</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-square-parking"></i>
+                    <span>Parking</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                   <i class="fa-solid fa-droplet"></i>
+                    <span>Smart Irrigation</span>
+                </a>
+
+            </nav>
+
+            <!-- LOG OUT -->
+            <a href="index.html" class="logout">
+                <i class="fa-solid fa-power-off"></i>
+                <span>Log out</span>
+            </a>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search ...">
+                </div>
+
+                <div class="admin-info">
+                    <i class="fa-regular fa-circle-user"></i>
+                    <span>Admin</span>
+                </div>
+
+            </header>
+
+
+            <!-- PAGE TITLE -->
+            <h1 class="page-title">Emergency</h1>
+
+
+            <!-- EMERGENCY CONTENT -->
+            <section class="emergency-content">
+
+                <!-- STATISTICS CARDS -->
+                <div class="emergency-stats">
+
+                    <!-- TRAFFIC EMERGENCY -->
+                    <div class="stat-card">
+
+                        <div class="stat-icon red-icon">
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+
+                        <div class="stat-info">
+                            <h2>Traffic Emergency</h2>
+                            <span class="active-badge">Active</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- AMBULANCE -->
+                    <div class="stat-card">
+
+                        <div class="stat-icon blue-icon">
+                            <i class="fa-solid fa-truck-medical"></i>
+                        </div>
+
+                        <div class="stat-info">
+                            <h2>Ambulance on Duty</h2>
+                            <p>2</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- RESPONSE TIME -->
+                    <div class="stat-card">
+
+                        <div class="stat-icon blue-icon">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </div>
+
+                        <div class="stat-info">
+                            <h2>AVG Response Time</h2>
+                            <span class="response-time">2 MIN</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTTOM SECTION -->
+                <div class="emergency-bottom">
+
+                    <!-- AMBULANCE IMAGE -->
+                    <div class="ambulance-image">
+
+                        <img src="images/ambulance.jpg"
+                             alt="Emergency Ambulance">
+
+                    </div>
+
+
+                    <!-- RECENT EMERGENCY -->
+                    <div class="recent-emergency">
+
+                        <!-- HEADER -->
+                        <div class="recent-header">
+
+                            <div class="recent-icon">
+                                <i class="fa-solid fa-tower-broadcast"></i>
+                            </div>
+
+                            <h2>Recent Emergency</h2>
+
+                        </div>
+
+
+                        <!-- EMERGENCY LIST -->
+                        <div class="emergency-list">
+
+                            <!-- MEDICAL EMERGENCY -->
+                            <div class="emergency-item">
+
+                                <div class="emergency-name">
+                                    <i class="fa-solid fa-triangle-exclamation medical-icon"></i>
+                                    <span>Medical Emergency</span>
+                                </div>
+
+                                <span class="status-badge progress">
+                                    In Progress
+                                </span>
+
+                            </div>
+
+
+                            <!-- SMOKE ALERT -->
+                            <div class="emergency-item">
+
+                                <div class="emergency-name">
+                                    <i class="fa-solid fa-triangle-exclamation smoke-icon"></i>
+                                    <span>Smoke Alert</span>
+                                </div>
+
+                                <span class="status-badge responding">
+                                    Responding
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+<script src="emergency.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spark City - Smart Traffic</title>
+
+    <link rel="stylesheet" href="traffic.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            <img src="images/spark-city-logo.png" alt="Spark City">
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html" class="menu-item">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="reports.html" class="menu-item">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="traffic.html" class="menu-item active">
+                <i class="fa-solid fa-car"></i>
+                <span>Smart Traffic</span>
+            </a>
+
+            <!-- Emergency -->
+            <a href="emergency.html" class="menu-item">
+                <i class="fa-solid fa-plus"></i>
+                <span>Emergency</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>Waste Management</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-wind"></i>
+                <span>Air Quality</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-square-parking"></i>
+                <span>Parking</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Smart Irrigation</span>
+            </a>
+
+        </nav>
+
+        <a href="index.html" class="logout">
+            <i class="fa-solid fa-power-off"></i>
+            <span>Log out</span>
+        </a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <label class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text" placeholder="Search traffic...">
+            </label>
+
+            <div class="admin-info">
+                <i class="fa-regular fa-circle-user"></i>
+                <span>Admin</span>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE TITLE -->
+        <h1 class="page-title">Smart Traffic</h1>
+
+
+        <!-- TRAFFIC CARDS -->
+        <section class="traffic-cards">
+
+            <!-- MAIN ROAD -->
+            <article class="traffic-card">
+
+                <h2>Main Road</h2>
+
+                <div class="traffic-light" id="mainLight">
+
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green active"></div>
+
+                </div>
+
+                <div class="road-status green-status" id="mainStatus">
+                    Green
+                </div>
+
+            </article>
+
+
+            <!-- SECONDARY ROAD -->
+            <article class="traffic-card">
+
+                <h2>Secondary Road</h2>
+
+                <div class="traffic-light" id="secondaryLight">
+
+                    <div class="light red active"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+
+                </div>
+
+                <div class="road-status red-status" id="secondaryStatus">
+                    RED
+                </div>
+
+            </article>
+
+
+            <!-- TIMER -->
+            <article class="traffic-card timer-card">
+
+                <h2>Timer Cycle</h2>
+
+                <div class="timer-circle">
+
+                    <div class="timer-content">
+
+                        <h3 id="timer">10S</h3>
+
+                        <p id="timerColor">Green</p>
+
+                    </div>
+
+                </div>
+
+                <div class="next-signal" id="nextSignal">
+                    Next : Yellow in 3 S
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- EMERGENCY MODE -->
+        <section class="emergency-mode">
+
+            <div class="emergency-title">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <span>Emergency Mode</span>
+
+            </div>
+
+            <label class="switch">
+
+                <input type="checkbox" id="emergencyToggle">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="traffic.js"></script>
+
+</body>
+</html>

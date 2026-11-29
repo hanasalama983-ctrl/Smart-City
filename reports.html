@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spark City - Reports</title>
+
+    <link rel="stylesheet" href="reports.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            <img src="images/spark-city-logo.png" alt="Spark City">
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html" class="menu-item">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="reports.html" class="menu-item active">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>Reports</span>
+            </a>
+
+            <a href="traffic.html" class="menu-item">
+                <i class="fa-solid fa-car"></i>
+                <span>Smart Traffic</span>
+            </a>
+
+            <!-- Emergency -->
+            <a href="emergency.html" class="menu-item">
+                <i class="fa-solid fa-plus"></i>
+                <span>Emergency</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>Waste Management</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-wind"></i>
+                <span>Air Quality</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-square-parking"></i>
+                <span>Parking</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-droplet"></i>
+                <span>Smart Irrigation</span>
+            </a>
+
+        </nav>
+
+        <a href="index.html" class="logout">
+            <i class="fa-solid fa-power-off"></i>
+            <span>Log out</span>
+        </a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <label class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput"
+                       placeholder="Search reports...">
+            </label>
+
+            <div class="admin-info">
+                <i class="fa-regular fa-circle-user"></i>
+                <span>Admin</span>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE TITLE -->
+        <h1 class="page-title">Reports</h1>
+
+
+        <!-- STATISTICS -->
+        <section class="statistics">
+
+            <article class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                </div>
+
+                <div class="stat-info">
+                    <h3>Total Reports</h3>
+                    <p id="totalReports">20</p>
+                </div>
+            </article>
+
+
+            <article class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div class="stat-info">
+                    <h3>Resolved</h3>
+                    <p id="resolvedReports">10</p>
+                </div>
+            </article>
+
+
+            <article class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                </div>
+
+                <div class="stat-info">
+                    <h3>In Progress</h3>
+                    <p id="progressReports">5</p>
+                </div>
+            </article>
+
+        </section>
+
+
+        <!-- MIDDLE SECTION -->
+        <section class="middle-section">
+
+            <!-- CITY STATUS -->
+            <article class="city-status panel">
+
+                <div class="section-title">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h2>City Status</h2>
+                </div>
+
+                <div class="city-map">
+                    <img src="images/city-status-map.png"
+                         alt="Smart City Map">
+                </div>
+
+            </article>
+
+
+            <!-- REPORT DETAILS -->
+            <article class="report-details panel">
+
+                <h2 class="details-title">Report Details</h2>
+
+                <div class="report-info">
+
+                    <div class="info-item">
+                        <i class="fa-regular fa-trash-can"></i>
+                        <span>Waste</span>
+                        <span class="status-badge progress">
+                            In progress
+                        </span>
+                    </div>
+
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>university</span>
+
+                        <span class="report-time">
+                            <i class="fa-regular fa-clock"></i>
+                            1 hours ago
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <!-- REPORT PROGRESS -->
+                <div class="progress-tracker">
+
+                    <div class="progress-step completed">
+                        <span>
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+                    </div>
+
+                    <div class="progress-line"></div>
+
+                    <div class="progress-step current">
+                        <span></span>
+                    </div>
+
+                    <div class="progress-line"></div>
+
+                    <div class="progress-step pending">
+                        <span></span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- RECENT REPORTS -->
+        <section class="recent-reports panel">
+
+            <h2 class="table-title">Recent Reports</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Type</th>
+                            <th>Location</th>
+                            <th>Status</th>
+                            <th>Submitted</th>
+                        </tr>
+                    </thead>
+
+
+                    <tbody id="reportsTable">
+
+                        <tr class="report-row">
+                            <td>2877</td>
+                            <td>Waste</td>
+                            <td>university</td>
+                            <td>
+                                <span class="table-status progress">
+                                    In progress
+                                </span>
+                            </td>
+                            <td>Submitted</td>
+                        </tr>
+
+
+                        <tr class="report-row">
+                            <td>2970</td>
+                            <td>Road</td>
+                            <td>Main Road</td>
+                            <td>
+                                <span class="table-status submitted">
+                                    Submitted
+                                </span>
+                            </td>
+                            <td>Submitted</td>
+                        </tr>
+
+
+                        <tr class="report-row">
+                            <td>2777</td>
+                            <td>Waste</td>
+                            <td>Public Garden</td>
+                            <td>
+                                <span class="table-status resolved">
+                                    Resolved
+                                </span>
+                            </td>
+                            <td>Submitted</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="reports.js"></script>
+
+</body>
+</html>

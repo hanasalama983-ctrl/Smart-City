@@ -1,12 +1,18 @@
-// SIDEBAR MENU
+/* =========================================
+   SIDEBAR MENU
+========================================= */
 
 const menuItems = document.querySelectorAll(".menu-item");
 
 menuItems.forEach(item => {
 
-    item.addEventListener("click", function(e) {
+    item.addEventListener("click", function (event) {
 
-        e.preventDefault();
+        const href = this.getAttribute("href");
+
+        if (href === "#") {
+            event.preventDefault();
+        }
 
         menuItems.forEach(link => {
             link.classList.remove("active");
@@ -19,51 +25,57 @@ menuItems.forEach(item => {
 });
 
 
-// SEARCH
+/* =========================================
+   SEARCH ALERTS
+========================================= */
 
 const searchInput = document.getElementById("searchInput");
 
-searchInput.addEventListener("input", function() {
-
-    const value = this.value.toLowerCase();
+if (searchInput) {
 
     const alerts = document.querySelectorAll(".alert-item");
 
-    alerts.forEach(alert => {
+    searchInput.addEventListener("input", function () {
 
-        const text = alert.textContent.toLowerCase();
+        const searchValue = this.value.trim().toLowerCase();
 
-        alert.style.display =
-            text.includes(value) ? "flex" : "none";
+        alerts.forEach(alert => {
+
+            const alertText = alert.textContent.toLowerCase();
+
+            alert.style.display = alertText.includes(searchValue)
+                ? "flex"
+                : "none";
+
+        });
 
     });
 
-});
+}
 
 
-// QUICK ACTIONS
+/* =========================================
+   QUICK ACTIONS
+========================================= */
+
+const actionMessages = {
+    parking: "Manage Parking selected",
+    gate: "Open Gate selected",
+    alert: "Send Alert selected",
+    irrigation: "Irrigation selected"
+};
 
 const actionButtons = document.querySelectorAll(".action-card");
 
 actionButtons.forEach(button => {
 
-    button.addEventListener("click", function() {
+    button.addEventListener("click", function () {
 
-        const action = this.dataset.action;
+        const message = actionMessages[this.dataset.action];
 
-        const messages = {
-
-            parking: "Manage Parking selected",
-
-            gate: "Open Gate selected",
-
-            alert: "Send Alert selected",
-
-            irrigation: "Irrigation selected"
-
-        };
-
-        alert(messages[action]);
+        if (message) {
+            alert(message);
+        }
 
     });
 

@@ -1,4 +1,4 @@
-/* GENERAL SETTINGS */
+/* ================= GENERAL SETTINGS ================= */
 
 * {
     margin: 0;
@@ -22,7 +22,7 @@ body {
 }
 
 
-/* LOGIN CONTAINER */
+/* ================= LOGIN CONTAINER ================= */
 
 .login-container {
     width: 100%;
@@ -38,7 +38,7 @@ body {
 }
 
 
-/* LOGIN BOX */
+/* ================= LOGIN BOX ================= */
 
 .login-box {
     width: 430px;
@@ -65,7 +65,7 @@ body {
 }
 
 
-/* LOGO */
+/* ================= LOGO ================= */
 
 .logo {
     width: 180px;
@@ -80,18 +80,19 @@ body {
     flex-shrink: 0;
 }
 
-.logo svg {
+.logo img {
     width: 100%;
     height: 100%;
 
+    object-fit: contain;
+
     display: block;
-    overflow: visible;
 
     filter: drop-shadow(0 0 12px rgba(0, 220, 255, 0.5));
 }
 
 
-/* TITLE */
+/* ================= TITLE ================= */
 
 .login-box h1 {
     color: #ffffff;
@@ -107,14 +108,14 @@ body {
 }
 
 
-/* FORM */
+/* ================= FORM ================= */
 
 .login-box form {
     width: 100%;
 }
 
 
-/* INPUT FIELDS */
+/* ================= INPUT FIELDS ================= */
 
 .input-box {
     width: 100%;
@@ -162,7 +163,7 @@ body {
 }
 
 
-/* REMEMBER ME */
+/* ================= REMEMBER ME ================= */
 
 .options {
     display: flex;
@@ -200,7 +201,7 @@ body {
 }
 
 
-/* LOGIN BUTTON */
+/* ================= LOGIN BUTTON ================= */
 
 button {
     width: 100%;
@@ -224,7 +225,7 @@ button:hover {
 }
 
 
-/* SMALL SCREENS */
+/* ================= SMALL SCREENS ================= */
 
 @media (max-height: 650px) and (min-width: 701px) {
 
@@ -258,7 +259,7 @@ button:hover {
 }
 
 
-/* MOBILE RESPONSIVE */
+/* ================= MOBILE RESPONSIVE ================= */
 
 @media (max-width: 700px) {
 
@@ -286,29 +287,13 @@ button:hover {
         padding: 25px 22px;
     }
 
-    
-   .logo {
-    width: 145px;
-    height: 135px;
-    margin: 0 auto 5px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-shrink: 0;
-}
+    .logo {
+        width: 145px;
+        height: 135px;
 
-.logo img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-}
+        margin: 0 auto 5px;
+    }
 
-.logo img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
     .login-box h1 {
         font-size: 30px;
     }
